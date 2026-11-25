@@ -42,6 +42,26 @@
   gap: 1rem;
 }
 
+// The optional `headerButton` global setting. Sized to sit inside the nav
+// pill rather than at the full button size used in page content. Two
+// classes, because the Styles stylesheet sets `.button` sizes and loads
+// after this bundle.
+.button.nav-bar__button {
+  padding: 8px 18px;
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+
+.mobile-nav__button {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+
+  &:empty {
+    display: none;
+  }
+}
+
 .nav__mobile-button {
   all: unset;
   display: none;

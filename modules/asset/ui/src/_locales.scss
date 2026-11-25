@@ -90,6 +90,17 @@
   }
 }
 
+// Shown instead of flags when the `localeFlags` global setting is off.
+.locales__toggler__globe {
+  flex-shrink: 0;
+}
+
+.locales__toggler__check-slot {
+  display: inline-flex;
+  justify-content: center;
+  width: 24px;
+}
+
 .locales__toggler__check {
   position: relative;
   z-index: 2;

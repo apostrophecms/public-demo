@@ -242,5 +242,17 @@
   "ghPrsForRepo": "{{state}} PRs für {{repo}}",
   "userAuthor": "Autor",
   "userAuthorHelp": "Die Autorenzeile, die genannt wird, wenn dieser Benutzer einen Artikel schreibt. Wird automatisch angelegt, sobald er zum ersten Mal an einem Artikel arbeitet.",
-  "pagination": "Seitennavigation"
+  "pagination": "Seitennavigation",
+  "header": "Kopfzeile",
+  "headerButton": "Header-Button",
+  "headerButtonHelp": "Ein Call-to-Action-Button am Ende der Navigationsleiste. Lassen Sie die Beschriftung leer, um ihn auszublenden.",
+  "siteNotice": "Hinweisleiste",
+  "siteNoticeHelp": "Eine einzeilige Leiste über der Kopfzeile auf jeder Seite. Lassen Sie den Text leer, um sie auszublenden.",
+  "siteNoticeText": "Hinweistext",
+  "localeFlags": "Flaggen im Sprachmenü anzeigen",
+  "localeFlagsHelp": "Flaggen stehen für Länder, nicht für Sprachen. Schalten Sie dies aus, um stattdessen ein Globus-Symbol anzuzeigen.",
+  "footerColumns": "Fußzeilen-Spalten",
+  "footerColumnsHelp": "Bis zu drei Spalten mit Links. Solange dies leer ist, zeigt die Fußzeile die Standard-Links von ApostropheCMS.",
+  "footerColumnHeading": "Spaltenüberschrift",
+  "footerColumnLinks": "Links"
 }

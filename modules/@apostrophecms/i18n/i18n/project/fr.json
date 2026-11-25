@@ -242,5 +242,17 @@
   "ghPrsForRepo": "PRs {{state}} pour {{repo}}",
   "userAuthor": "Auteur",
   "userAuthorHelp": "La signature créditée lorsque cet utilisateur écrit un article. Créée automatiquement la première fois qu’il travaille sur un article.",
-  "pagination": "Pagination"
+  "pagination": "Pagination",
+  "header": "En-tête",
+  "headerButton": "Bouton d’en-tête",
+  "headerButtonHelp": "Un bouton d’appel à l’action à la fin de la barre de navigation. Laissez le libellé vide pour le masquer.",
+  "siteNotice": "Bandeau d’annonce",
+  "siteNoticeHelp": "Une barre d’une ligne affichée au-dessus de l’en-tête sur chaque page. Laissez le texte vide pour la masquer.",
+  "siteNoticeText": "Texte de l’annonce",
+  "localeFlags": "Afficher les drapeaux dans le menu des langues",
+  "localeFlagsHelp": "Les drapeaux représentent des pays, pas des langues. Désactivez cette option pour afficher une icône de globe.",
+  "footerColumns": "Colonnes du pied de page",
+  "footerColumnsHelp": "Jusqu’à trois colonnes de liens. Tant que ce champ est vide, le pied de page affiche les liens ApostropheCMS par défaut.",
+  "footerColumnHeading": "Titre de la colonne",
+  "footerColumnLinks": "Liens"
 }

@@ -242,5 +242,17 @@
   "ghPrsForRepo": "{{state}} PRs for {{repo}}",
   "userAuthor": "Author",
   "userAuthorHelp": "The byline credited when this user writes an article. Created automatically the first time they work on one.",
-  "pagination": "Pagination"
+  "pagination": "Pagination",
+  "header": "Header",
+  "headerButton": "Header Button",
+  "headerButtonHelp": "A call-to-action button at the end of the navigation bar. Leave the label empty to hide it.",
+  "siteNotice": "Site Notice",
+  "siteNoticeHelp": "A one-line bar shown above the header on every page. Leave the text empty to hide it.",
+  "siteNoticeText": "Notice Text",
+  "localeFlags": "Show Flags in the Language Menu",
+  "localeFlagsHelp": "Flags stand for countries, not languages. Turn this off to show a globe icon instead.",
+  "footerColumns": "Footer Columns",
+  "footerColumnsHelp": "Up to three columns of links. While this is empty, the footer shows the default ApostropheCMS links.",
+  "footerColumnHeading": "Column Heading",
+  "footerColumnLinks": "Links"
 }
