@@ -46,6 +46,40 @@ function logoUrls(global, apos) {
   };
 }
 
+// `localeFlags` defaults to true in modules/@apostrophecms/global/index.js.
+// A global document saved before the field existed has no value at all, which
+// also means flags.
+function localeFlags(global) {
+  return !global || global.localeFlags !== false;
+}
+
+// The site logo from global settings, used in the header and the footer.
+// `fallback` renders when no logo is set. `data-site-logo` and the two URL
+// attributes let modules/asset/ui/src/_dark-light-switch.js swap in the dark
+// logo.
+function SiteLogo({
+  global, apos, id, fallback
+}) {
+  const {
+    logoAttachment, logoAttachmentDark, logoUrl, logoUrlDark
+  } = logoUrls(global, apos);
+  if (!logoAttachment) {
+    return fallback;
+  }
+  return (
+    <img
+      id={id}
+      src={logoUrl}
+      alt={global && global.siteTitle}
+      width={apos.attachment.getWidth(logoAttachment) || '100'}
+      height={apos.attachment.getHeight(logoAttachment) || '36'}
+      data-site-logo
+      data-dark-url={logoAttachmentDark ? logoUrlDark : undefined}
+      data-light-url={logoUrl}
+    />
+  );
+}
+
 function NavLinks({ home, page }) {
   const homeSlug = home && home.slug;
   const pageSlug = page && page.slug;
@@ -135,13 +169,13 @@ function ExtraHead({ apos }) {
   );
 }
 
-// `global.headerButton` and `global.siteNotice` are object fields using the
-// lib/link.js fields, so apos.helper.linkPath() resolves them like any other
-// link. Each renders only once it has the text and a destination it needs.
+// `button` and `notice` are the `headerButton` and `siteNotice` global
+// fields. Both use the lib/link.js fields, so apos.helper.linkPath() resolves
+// them like any other link. Each renders only once it has the text and a
+// destination it needs.
 function HeaderButton({
-  global, apos, Template
+  button, apos, Template
 }) {
-  const button = global && global.headerButton;
   const path = button && apos.helper.linkPath(button);
   if (!button || !button.linkText || !path) {
     return null;
@@ -158,9 +192,8 @@ function HeaderButton({
 }
 
 function SiteNotice({
-  global, apos, Template
+  notice, apos, Template
 }) {
-  const notice = global && global.siteNotice;
   if (!notice || !notice.text) {
     return null;
   }
@@ -189,9 +222,6 @@ function SiteNotice({
 function Header({
   home, page, global, localizations, apos, Template, __t
 }) {
-  const {
-    logoAttachment, logoAttachmentDark, logoUrl, logoUrlDark
-  } = logoUrls(global, apos);
   return (
     <header className="header">
       <div className="nav-bar">
@@ -199,21 +229,12 @@ function Header({
           {/* Locale-aware: a hardcoded "/" sends visitors from /fr or /de to
               the English home page. home._url carries the locale prefix. */}
           <a href={(home && home._url) || '/'}>
-            {logoAttachment
-              ? (
-                <img
-                  id="nav-logo"
-                  src={logoUrl}
-                  alt={global && global.siteTitle}
-                  width={apos.attachment.getWidth(logoAttachment) || '100'}
-                  height={apos.attachment.getHeight(logoAttachment) || '36'}
-                  data-dark-url={logoAttachmentDark ? logoUrlDark : undefined}
-                  data-light-url={logoUrl}
-                />
-              )
-              : (
-                global && global.siteTitle
-              )}
+            <SiteLogo
+              global={global}
+              apos={apos}
+              id="nav-logo"
+              fallback={global && global.siteTitle}
+            />
           </a>
         </h2>
         <nav className="nav" role="navigation">
@@ -225,7 +246,11 @@ function Header({
             apos={apos}
             flags={localeFlags(global)}
           />
-          <HeaderButton global={global} apos={apos} Template={Template} />
+          <HeaderButton
+            button={global && global.headerButton}
+            apos={apos}
+            Template={Template}
+          />
         </div>
         <button className="nav__mobile-button" data-mobile-trigger aria-controls="mobile-nav">
           <svg
@@ -286,17 +311,14 @@ function MobileNav({
         />
       </div>
       <div className="mobile-nav__button">
-        <HeaderButton global={global} apos={apos} Template={Template} />
+        <HeaderButton
+          button={global && global.headerButton}
+          apos={apos}
+          Template={Template}
+        />
       </div>
     </div>
   );
-}
-
-// `localeFlags` defaults to true in modules/@apostrophecms/global/index.js.
-// A global document saved before the field existed has no value at all, which
-// also means flags.
-function localeFlags(global) {
-  return !global || global.localeFlags !== false;
 }
 
 // One editor-defined footer column: a heading and its links.
@@ -312,42 +334,21 @@ function FooterColumn({
   return (
     <div className="footer__column">
       <h4>{column.heading}</h4>
-      <ul>
-        {links.map(({ link, path }) => (
-          <li>
-            <Template
-              templateName="link.jsx"
-              label={link.linkText}
-              path={path}
-              target={link.linkTarget}
-            />
-          </li>
-        ))}
-      </ul>
+      {links.length > 0 && (
+        <ul>
+          {links.map(({ link, path }) => (
+            <li>
+              <Template
+                templateName="link.jsx"
+                label={link.linkText}
+                path={path}
+                target={link.linkTarget}
+              />
+            </li>
+          ))}
+        </ul>
+      )}
     </div>
-  );
-}
-
-// The footer logo is the site logo when one is set, and the ApostropheCMS
-// wordmark otherwise. The data attributes let the light/dark switch in
-// modules/asset/ui/src/_dark-light-switch.js swap it like the nav logo.
-function FooterLogo({ global, apos }) {
-  const {
-    logoAttachment, logoAttachmentDark, logoUrl, logoUrlDark
-  } = logoUrls(global, apos);
-  if (!logoAttachment) {
-    return <Logo />;
-  }
-  return (
-    <img
-      src={logoUrl}
-      alt={global.siteTitle}
-      width={apos.attachment.getWidth(logoAttachment) || '100'}
-      height={apos.attachment.getHeight(logoAttachment) || '36'}
-      data-site-logo
-      data-dark-url={logoAttachmentDark ? logoUrlDark : undefined}
-      data-light-url={logoUrl}
-    />
   );
 }
 
@@ -360,7 +361,12 @@ function Footer({
       <div className="footer__section footer__top">
         <div className="footer__column footer__column--logo">
           <a href={(home && home._url) || '/'} className="footer__logo">
-            <FooterLogo global={global} apos={apos} />
+            {/* The built-in footer is an ApostropheCMS footer as a whole, so
+                it keeps the ApostropheCMS wordmark. Once an editor adds
+                columns of their own, the footer shows their site logo. */}
+            {columns.length
+              ? <SiteLogo global={global} apos={apos} fallback={<Logo />} />
+              : <Logo />}
           </a>
         </div>
         {columns.length
@@ -481,7 +487,11 @@ export default function ({
       extraHead={<ExtraHead apos={apos} />}
       main={
         <>
-          <SiteNotice global={global} apos={apos} Template={Template} />
+          <SiteNotice
+            notice={global && global.siteNotice}
+            apos={apos}
+            Template={Template}
+          />
           <Header
             home={home}
             page={page}

@@ -245,7 +245,7 @@
   "pagination": "Seitennavigation",
   "header": "Kopfzeile",
   "headerButton": "Header-Button",
-  "headerButtonHelp": "Ein Call-to-Action-Button am Ende der Navigationsleiste. Lassen Sie die Beschriftung leer, um ihn auszublenden.",
+  "headerButtonHelp": "Ein Call-to-Action-Button am Ende der Navigationsleiste. Lassen Sie den Linktext leer, um ihn auszublenden.",
   "siteNotice": "Hinweisleiste",
   "siteNoticeHelp": "Eine einzeilige Leiste über der Kopfzeile auf jeder Seite. Lassen Sie den Text leer, um sie auszublenden.",
   "siteNoticeText": "Hinweistext",

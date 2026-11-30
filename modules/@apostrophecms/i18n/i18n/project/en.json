@@ -245,7 +245,7 @@
   "pagination": "Pagination",
   "header": "Header",
   "headerButton": "Header Button",
-  "headerButtonHelp": "A call-to-action button at the end of the navigation bar. Leave the label empty to hide it.",
+  "headerButtonHelp": "A call-to-action button at the end of the navigation bar. Leave the link text empty to hide it.",
   "siteNotice": "Site Notice",
   "siteNoticeHelp": "A one-line bar shown above the header on every page. Leave the text empty to hide it.",
   "siteNoticeText": "Notice Text",

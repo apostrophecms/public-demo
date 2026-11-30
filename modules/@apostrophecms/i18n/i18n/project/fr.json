@@ -245,7 +245,7 @@
   "pagination": "Pagination",
   "header": "En-tête",
   "headerButton": "Bouton d’en-tête",
-  "headerButtonHelp": "Un bouton d’appel à l’action à la fin de la barre de navigation. Laissez le libellé vide pour le masquer.",
+  "headerButtonHelp": "Un bouton d’appel à l’action à la fin de la barre de navigation. Laissez le texte du lien vide pour le masquer.",
   "siteNotice": "Bandeau d’annonce",
   "siteNoticeHelp": "Une barre d’une ligne affichée au-dessus de l’en-tête sur chaque page. Laissez le texte vide pour la masquer.",
   "siteNoticeText": "Texte de l’annonce",

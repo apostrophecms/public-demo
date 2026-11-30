@@ -59,11 +59,11 @@ export default () => {
     }
   }
 
-  // The logo URLs come from data attributes rendered in views/layout.jsx, on
-  // the nav logo (#nav-logo) and the footer logo ([data-site-logo]).
+  // The logo URLs come from data attributes that SiteLogo in views/layout.jsx
+  // renders on the header and footer logos.
   // Only http(s) URLs are accepted before they are assigned to `src`.
   function updateLogos(dark) {
-    document.querySelectorAll('#nav-logo, [data-site-logo]').forEach((logo) => {
+    document.querySelectorAll('[data-site-logo]').forEach((logo) => {
       const url = safeUrl(logo.getAttribute(dark ? 'data-dark-url' : 'data-light-url'));
       if (url && logo.getAttribute('src') !== url) {
         logo.setAttribute('src', url);

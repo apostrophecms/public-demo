@@ -245,7 +245,7 @@
   "pagination": "Paginación",
   "header": "Encabezado",
   "headerButton": "Botón del encabezado",
-  "headerButtonHelp": "Un botón de llamada a la acción al final de la barra de navegación. Deje la etiqueta vacía para ocultarlo.",
+  "headerButtonHelp": "Un botón de llamada a la acción al final de la barra de navegación. Deje el texto del enlace vacío para ocultarlo.",
   "siteNotice": "Aviso del sitio",
   "siteNoticeHelp": "Una barra de una línea que se muestra sobre el encabezado en cada página. Deje el texto vacío para ocultarla.",
   "siteNoticeText": "Texto del aviso",
