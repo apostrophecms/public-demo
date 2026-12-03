@@ -4,6 +4,13 @@ export default {
     description: 'project:richTextDescription',
     previewImage: 'svg',
     className: 'widget demo-rte',
+    // How the AI assistant uses the styles below (see lib/area.js). The card
+    // widget's rich text variants opt out in app.js.
+    aiHow: 'Start sections with H2, then H3 and H4 below it. The page title is ' +
+      'already the H1. Large Paragraph (p.large) is the one intro paragraph under a ' +
+      'heading. Meta (h6.meta) is a short uppercase label above a heading, never a ' +
+      'heading itself. Highlights (span.highlight-*) color a few words for emphasis, ' +
+      'never whole paragraphs.',
     imageStyles: [
       {
         value: 'image-full',

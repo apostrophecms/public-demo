@@ -10,7 +10,10 @@ export default {
     label: 'project:pricingCard',
     icon: 'card-bulleted-icon',
     previewImage: 'svg',
-    description: 'project:pricingCardDescription'
+    description: 'project:pricingCardDescription',
+    // When the AI assistant picks this widget
+    aiWhen: 'One plan of a pricing table: its price, features and a button. Several ' +
+      'side by side go in a Layout, one per column.'
   },
   fields: {
     add: {

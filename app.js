@@ -50,12 +50,16 @@ apostrophe({
     'card-title-rt-widget': {
       extend: '@apostrophecms/rich-text-widget',
       options: {
+        // The page rich text rules don't apply inside a card
+        aiHow: null,
         defaultData: { content: '<h3 class="card__title">My Card Title</h3>' }
       }
     },
     'card-content-rt-widget': {
       extend: '@apostrophecms/rich-text-widget',
       options: {
+        // The page rich text rules don't apply inside a card
+        aiHow: null,
         defaultData: { content: '<p class="card__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>' }
       }
     },
