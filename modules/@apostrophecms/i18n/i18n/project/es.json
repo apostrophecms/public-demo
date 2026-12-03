@@ -265,5 +265,13 @@
   "logos": "Logotipos",
   "logoName": "Nombre",
   "logoNameHelp": "Se usa como descripción de la imagen. Se muestra como texto si no hay imagen.",
-  "logoImage": "Imagen del logotipo"
+  "logoImage": "Imagen del logotipo",
+  "testimonial": "Testimonio",
+  "testimonialDescription": "Mostrar una cita de un cliente, con su nombre y foto",
+  "testimonialQuote": "Cita",
+  "testimonialName": "Nombre",
+  "testimonialRole": "Cargo",
+  "testimonialRoleHelp": "Cargo y empresa, por ejemplo «Responsable de producto, Fernhill».",
+  "testimonialPhoto": "Foto",
+  "testimonialMarkColor": "Color de las comillas"
 }

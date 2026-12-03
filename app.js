@@ -65,6 +65,7 @@ apostrophe({
     },
     'price-card-widget': {},
     'logo-row-widget': {},
+    'testimonial-widget': {},
 
     // A page type for ordinary pages
     'default-page': {},

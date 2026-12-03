@@ -265,5 +265,13 @@
   "logos": "Logos",
   "logoName": "Nom",
   "logoNameHelp": "Utilisé comme description de l’image. Affiché en texte s’il n’y a pas d’image.",
-  "logoImage": "Image du logo"
+  "logoImage": "Image du logo",
+  "testimonial": "Témoignage",
+  "testimonialDescription": "Afficher la citation d’un client, avec son nom et sa photo",
+  "testimonialQuote": "Citation",
+  "testimonialName": "Nom",
+  "testimonialRole": "Fonction",
+  "testimonialRoleHelp": "Poste et entreprise, par exemple « Responsable produit, Fernhill ».",
+  "testimonialPhoto": "Photo",
+  "testimonialMarkColor": "Couleur du guillemet"
 }

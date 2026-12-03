@@ -265,5 +265,13 @@
   "logos": "Logos",
   "logoName": "Name",
   "logoNameHelp": "Used as the image description. Shown as text when there is no image.",
-  "logoImage": "Logo Image"
+  "logoImage": "Logo Image",
+  "testimonial": "Testimonial",
+  "testimonialDescription": "Show a quote from a customer, with their name and photo",
+  "testimonialQuote": "Quote",
+  "testimonialName": "Name",
+  "testimonialRole": "Role",
+  "testimonialRoleHelp": "Job title and company, such as \"Product lead, Fernhill\".",
+  "testimonialPhoto": "Photo",
+  "testimonialMarkColor": "Quote Mark Color"
 }

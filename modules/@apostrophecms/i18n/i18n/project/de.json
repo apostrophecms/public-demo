@@ -265,5 +265,13 @@
   "logos": "Logos",
   "logoName": "Name",
   "logoNameHelp": "Wird als Bildbeschreibung verwendet. Ohne Bild wird der Name als Text angezeigt.",
-  "logoImage": "Logobild"
+  "logoImage": "Logobild",
+  "testimonial": "Kundenstimme",
+  "testimonialDescription": "Ein Zitat eines Kunden mit Name und Foto anzeigen",
+  "testimonialQuote": "Zitat",
+  "testimonialName": "Name",
+  "testimonialRole": "Rolle",
+  "testimonialRoleHelp": "Position und Firma, zum Beispiel „Produktleitung, Fernhill“.",
+  "testimonialPhoto": "Foto",
+  "testimonialMarkColor": "Farbe des Anführungszeichens"
 }
