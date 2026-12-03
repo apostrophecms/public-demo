@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="130px" height="89px" viewBox="0 0 130 89" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title>Logo row</title>
+    <rect width="130" height="89" fill="#FFFFFF"/>
+    <rect x="11.2" y="11.2" width="107.6" height="66.6" rx="4.8" fill="#F2F6FD" stroke="#ADC4FE" stroke-width="2.4"/>
+    <line x1="40" y1="30" x2="90" y2="30" stroke="#ADC4FE" stroke-width="4" stroke-linecap="round"/>
+    <rect x="22" y="44" width="18" height="14" rx="3" fill="#2C5AD8"/>
+    <circle cx="56" cy="51" r="7" fill="none" stroke="#2C5AD8" stroke-width="3.5"/>
+    <path d="M74 58 L82 44 L90 58 Z" fill="#2C5AD8"/>
+    <rect x="96" y="46" width="12" height="10" rx="2" fill="#2C5AD8"/>
+</svg>

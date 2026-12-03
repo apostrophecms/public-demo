@@ -257,5 +257,13 @@
   "footerColumnLinks": "Links",
   "footerTagline": "Fußzeilen-Slogan",
   "footerCopyright": "Copyright-Zeile",
-  "footerCopyrightHelp": "Wird unten in der Fußzeile angezeigt. Leer lassen, um © und das Jahr mit dem Seitentitel anzuzeigen."
+  "footerCopyrightHelp": "Wird unten in der Fußzeile angezeigt. Leer lassen, um © und das Jahr mit dem Seitentitel anzuzeigen.",
+  "logoRow": "Logoleiste",
+  "logoRowDescription": "Eine Reihe von Kunden- oder Partnerlogos anzeigen",
+  "logoRowHeading": "Überschrift",
+  "logoRowHeadingHelp": "Eine kurze Zeile über den Logos, zum Beispiel wer Ihr Produkt nutzt.",
+  "logos": "Logos",
+  "logoName": "Name",
+  "logoNameHelp": "Wird als Bildbeschreibung verwendet. Ohne Bild wird der Name als Text angezeigt.",
+  "logoImage": "Logobild"
 }

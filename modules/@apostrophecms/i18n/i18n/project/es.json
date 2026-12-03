@@ -257,5 +257,13 @@
   "footerColumnLinks": "Enlaces",
   "footerTagline": "Eslogan del pie de página",
   "footerCopyright": "Línea de copyright",
-  "footerCopyrightHelp": "Se muestra al final del pie de página. Déjelo vacío para mostrar © y el año con el título del sitio."
+  "footerCopyrightHelp": "Se muestra al final del pie de página. Déjelo vacío para mostrar © y el año con el título del sitio.",
+  "logoRow": "Fila de logotipos",
+  "logoRowDescription": "Mostrar una fila de logotipos de clientes o socios",
+  "logoRowHeading": "Título",
+  "logoRowHeadingHelp": "Una línea breve sobre los logotipos, por ejemplo quién usa su producto.",
+  "logos": "Logotipos",
+  "logoName": "Nombre",
+  "logoNameHelp": "Se usa como descripción de la imagen. Se muestra como texto si no hay imagen.",
+  "logoImage": "Imagen del logotipo"
 }

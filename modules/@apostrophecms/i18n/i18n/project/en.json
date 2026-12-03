@@ -257,5 +257,13 @@
   "footerColumnLinks": "Links",
   "footerTagline": "Footer Tagline",
   "footerCopyright": "Copyright Line",
-  "footerCopyrightHelp": "Shown at the bottom of the footer. Leave empty to show © and the year with the site title."
+  "footerCopyrightHelp": "Shown at the bottom of the footer. Leave empty to show © and the year with the site title.",
+  "logoRow": "Logo Row",
+  "logoRowDescription": "Show a row of customer or partner logos",
+  "logoRowHeading": "Heading",
+  "logoRowHeadingHelp": "A short line above the logos, such as who uses your product.",
+  "logos": "Logos",
+  "logoName": "Name",
+  "logoNameHelp": "Used as the image description. Shown as text when there is no image.",
+  "logoImage": "Logo Image"
 }

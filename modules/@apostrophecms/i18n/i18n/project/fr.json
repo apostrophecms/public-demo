@@ -257,5 +257,13 @@
   "footerColumnLinks": "Liens",
   "footerTagline": "Slogan du pied de page",
   "footerCopyright": "Ligne de copyright",
-  "footerCopyrightHelp": "Affichée en bas du pied de page. Laissez vide pour afficher © et l’année avec le titre du site."
+  "footerCopyrightHelp": "Affichée en bas du pied de page. Laissez vide pour afficher © et l’année avec le titre du site.",
+  "logoRow": "Rangée de logos",
+  "logoRowDescription": "Afficher une rangée de logos de clients ou de partenaires",
+  "logoRowHeading": "Titre",
+  "logoRowHeadingHelp": "Une courte phrase au-dessus des logos, par exemple qui utilise votre produit.",
+  "logos": "Logos",
+  "logoName": "Nom",
+  "logoNameHelp": "Utilisé comme description de l’image. Affiché en texte s’il n’y a pas d’image.",
+  "logoImage": "Image du logo"
 }
