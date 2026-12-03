@@ -25,7 +25,10 @@ export default {
     icon: 'card-text-icon',
     previewImage: 'svg',
     description: 'project:cardAdd',
-    initialModal: false
+    initialModal: false,
+    // When the AI assistant picks this widget
+    aiWhen: 'A short feature or benefit: an icon, a title and a sentence. Several ' +
+      'side by side go in a Layout, one per column.'
   },
   fields: {
     add: {
