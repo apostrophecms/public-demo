@@ -33,6 +33,30 @@ apostrophe({
     // Manage site's favicon via the Global Settings menu
     '@apostrophecms/favicon': {},
 
+    '@apostrophecms/ai': {
+      options: {
+        providers: {
+          openai: {}
+        },
+        // The image route: where generateImage lands when a call names no
+        // provider. Quality stays on the cheap rung while the prototype is
+        // played live; a per-call quality would win over it
+        image: {
+          provider: 'openai',
+          model: 'gpt-image-2',
+          quality: 'low'
+        }
+      }
+    },
+
+    '@apostrophecms/assistant': {
+      enabled: true
+    },
+
+    '@apostrophecms/mcp': {
+      enabled: true
+    },
+
     // Manage page and piece open graph data
     '@apostrophecms/open-graph': {},
 
