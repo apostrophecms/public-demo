@@ -1,6 +1,8 @@
 # AGENTS.md — public-demo
 
-Machine-readable project brief for AI coding assistants. Facts and conventions only.
+Machine-readable project brief for AI coding assistants. Facts and conventions only. For anything
+not covered here — API details, options, edge cases — consult the docs:
+https://apostrophecms.com/docs/
 
 ---
 
@@ -64,7 +66,7 @@ export default function ({ page }, { Area }) {
 
 1. **`data`** — the same object referenced as `data.*` in Nunjucks. Destructure it; write
    `page.title`, not `data.page.title`. See [Reading Data](#reading-data).
-2. **Helpers** — `{ apos, helpers, Area, Component, Extend, Template, Widget, __t }`.
+2. **Helpers** — `{ apos, helpers, Area, Field, Component, Extend, Template, Widget, __t }`.
 
 The function may be `async`, but does not need to be in order to render async children. Apostrophe
 awaits all pending output before sending the response. Declare `async` only when the template itself
@@ -90,6 +92,7 @@ component templates, `<Template>` targets, the 404, and `views/layout.jsx`. Ther
 | `apos` | The real `self.apos`. Call any module method directly. **Prefer this.** |
 | `helpers` | The Nunjucks-oriented helper wrappers. Equivalent to Nunjucks's `apos`. Use only when you need a Nunjucks helper's exact behavior. |
 | `Area` | Renders an area. Replaces `{% area %}` |
+| `Field` | Renders a `string` or `richText` field, editable in place. Replaces `{% field %}`. Options go in `with`: `<Field doc={widget} name="content" with={{ class: 'x' }} />` |
 | `Component` | Invokes an async component. Replaces `{% component %}` |
 | `Template` | Renders another template, **include semantics** (props arrive as data). Replaces `{% include %}` |
 | `Extend` | Renders another template, **extends semantics**. Against a `.html` target, props become `{% block %}` overrides. Replaces `{% extends %}` |
@@ -336,7 +339,7 @@ JSX receives the real `apos`, so methods are called directly:
 
 - `apos.helper.linkPath(link)` — canonical link resolver; accepts a widget or field group using the
   `lib/link.js` pattern; returns a URL string
-- `apos.helper.formatDate(date)` — formats a date as `"Month D, YYYY"`
+- `apos.helper.formatDate(date, locale)` — formats a date for the locale (default `en`), e.g. `"October 28, 2026"` / `"28 octobre 2026"`
 
 These are **not** reachable from Nunjucks templates, which resolve `apos.helper.*` against
 registered helpers rather than methods. That is intentional: all templates consuming them are JSX.
@@ -378,3 +381,7 @@ markup. Cache busting comes from the release directory.
 This applies only to `public/` files referenced by `/modules/...` path. Any other file Vite emits
 may be fingerprinted under `/assets/`, and there is no supported API for resolving those names.
 Reference such files from CSS rather than building their URLs in a template.
+
+## Team Conventions
+
+<!-- Add your team's own conventions below. Keep entries as facts, file paths and rules. -->
