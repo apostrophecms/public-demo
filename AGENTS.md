@@ -382,6 +382,11 @@ This applies only to `public/` files referenced by `/modules/...` path. Any othe
 may be fingerprinted under `/assets/`, and there is no supported API for resolving those names.
 Reference such files from CSS rather than building their URLs in a template.
 
+## Skills
+
+- Before writing or reviewing AI guidance (`guidance`, `aiWhen`, `aiHow`), read `.agents/skills/apostrophe-ai-guidance/SKILL.md`.
+- Before branding the site, or changing Global Styles or widget styles, read `.agents/skills/apostrophe-branding/SKILL.md`.
+
 ## Team Conventions
 
 <!-- Add your team's own conventions below. Keep entries as facts, file paths and rules. -->
