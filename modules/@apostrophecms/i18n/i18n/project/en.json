@@ -252,7 +252,11 @@
   "localeFlags": "Show Flags in the Language Menu",
   "localeFlagsHelp": "Flags stand for countries, not languages. Turn this off to show a globe icon instead.",
   "footerColumns": "Footer Columns",
-  "footerColumnsHelp": "Up to three columns of links. While this is empty, the footer shows the default ApostropheCMS links.",
+  "footerColumnsHelp": "Up to four columns of links. While this is empty, the footer shows the default ApostropheCMS links.",
   "footerColumnHeading": "Column Heading",
-  "footerColumnLinks": "Links"
+  "footerColumnLinks": "Links",
+  "footerTagline": "Footer Tagline",
+  "footerCopyright": "Copyright Line",
+  "footerCopyrightHelp": "Shown at the bottom of the footer. Leave empty to show © and the year with the site title.",
+  "footerBuiltWith": "Demo site built with ApostropheCMS"
 }

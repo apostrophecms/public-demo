@@ -356,24 +356,46 @@ function Footer({
   home, global, apos, Template, __t
 }) {
   const columns = (global && global.footerColumns) || [];
-  return (
-    <footer className="footer">
-      <div className="footer__section footer__top">
-        <div className="footer__column footer__column--logo">
-          <a href={(home && home._url) || '/'} className="footer__logo">
-            {/* The built-in footer is an ApostropheCMS footer as a whole, so
-                it keeps the ApostropheCMS wordmark. Once an editor adds
-                columns of their own, the footer shows their site logo. */}
-            {columns.length
-              ? <SiteLogo global={global} apos={apos} fallback={<Logo />} />
-              : <Logo />}
-          </a>
+  // The built-in footer is an ApostropheCMS footer as a whole, so it keeps
+  // the ApostropheCMS wordmark and its centered layout.
+  if (!columns.length) {
+    return (
+      <footer className="footer">
+        <div className="footer__section footer__top">
+          <div className="footer__column footer__column--logo">
+            <a href={(home && home._url) || '/'} className="footer__logo">
+              <Logo />
+            </a>
+          </div>
+          <DefaultFooterColumns __t={__t} />
         </div>
-        {columns.length
-          ? columns.map((column) => (
-            <FooterColumn column={column} apos={apos} Template={Template} />
-          ))
-          : <DefaultFooterColumns __t={__t} />}
+      </footer>
+    );
+  }
+  // Once an editor adds columns of their own, the footer becomes the site's:
+  // its logo and tagline, the columns, and a copyright line.
+  const copyright = global.footerCopyright ||
+    `© ${new Date().getFullYear()} ${global.siteTitle || ''}`.trim();
+  return (
+    <footer className="footer footer--site">
+      <div className="footer__section footer__top">
+        <div className="footer__column footer__column--brand">
+          <a href={(home && home._url) || '/'} className="footer__logo">
+            <SiteLogo global={global} apos={apos} fallback={<Logo />} />
+          </a>
+          {global.footerTagline && (
+            <p className="footer__tagline">{global.footerTagline}</p>
+          )}
+        </div>
+        {columns.map((column) => (
+          <FooterColumn column={column} apos={apos} Template={Template} />
+        ))}
+      </div>
+      <div className="footer__section footer__bottom">
+        <span>{copyright}</span>
+        <a href="https://apostrophecms.com/?utm_source=demo">
+          {__t('project:footerBuiltWith')}
+        </a>
       </div>
     </footer>
   );

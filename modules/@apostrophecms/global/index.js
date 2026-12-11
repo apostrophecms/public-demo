@@ -59,14 +59,13 @@ export default {
       },
       // Footer link columns. While this is empty the footer shows the
       // built-in ApostropheCMS columns from views/layout.jsx, so sites that
-      // never set it keep the footer they had, wordmark included. At most
-      // three, because the footer grid has four slots and the logo takes one.
+      // never set it keep the footer they had, wordmark included.
       footerColumns: {
         label: 'project:footerColumns',
         help: 'project:footerColumnsHelp',
         type: 'array',
         titleField: 'heading',
-        max: 3,
+        max: 4,
         fields: {
           add: {
             heading: {
@@ -87,6 +86,19 @@ export default {
             }
           }
         }
+      },
+      // Shown under the logo when the site has its own footer columns.
+      footerTagline: {
+        label: 'project:footerTagline',
+        type: 'string',
+        textarea: true
+      },
+      // The left side of the footer's bottom line. Empty means
+      // "© <year> <site title>".
+      footerCopyright: {
+        label: 'project:footerCopyright',
+        help: 'project:footerCopyrightHelp',
+        type: 'string'
       }
     },
     group: {
@@ -100,7 +112,7 @@ export default {
       },
       footer: {
         label: 'project:footer',
-        fields: [ 'footerColumns' ]
+        fields: [ 'footerColumns', 'footerTagline', 'footerCopyright' ]
       }
     }
   }

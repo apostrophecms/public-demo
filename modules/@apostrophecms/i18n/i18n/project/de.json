@@ -252,7 +252,11 @@
   "localeFlags": "Flaggen im Sprachmenü anzeigen",
   "localeFlagsHelp": "Flaggen stehen für Länder, nicht für Sprachen. Schalten Sie dies aus, um stattdessen ein Globus-Symbol anzuzeigen.",
   "footerColumns": "Fußzeilen-Spalten",
-  "footerColumnsHelp": "Bis zu drei Spalten mit Links. Solange dies leer ist, zeigt die Fußzeile die Standard-Links von ApostropheCMS.",
+  "footerColumnsHelp": "Bis zu vier Spalten mit Links. Solange dies leer ist, zeigt die Fußzeile die Standard-Links von ApostropheCMS.",
   "footerColumnHeading": "Spaltenüberschrift",
-  "footerColumnLinks": "Links"
+  "footerColumnLinks": "Links",
+  "footerTagline": "Fußzeilen-Slogan",
+  "footerCopyright": "Copyright-Zeile",
+  "footerCopyrightHelp": "Wird unten in der Fußzeile angezeigt. Leer lassen, um © und das Jahr mit dem Seitentitel anzuzeigen.",
+  "footerBuiltWith": "Demo-Website, erstellt mit ApostropheCMS"
 }
