@@ -257,6 +257,5 @@
   "footerColumnLinks": "Links",
   "footerTagline": "Footer Tagline",
   "footerCopyright": "Copyright Line",
-  "footerCopyrightHelp": "Shown at the bottom of the footer. Leave empty to show © and the year with the site title.",
-  "footerBuiltWith": "Demo site built with ApostropheCMS"
+  "footerCopyrightHelp": "Shown at the bottom of the footer. Leave empty to show © and the year with the site title."
 }

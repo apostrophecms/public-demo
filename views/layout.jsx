@@ -373,7 +373,8 @@ function Footer({
     );
   }
   // Once an editor adds columns of their own, the footer becomes the site's:
-  // its logo and tagline, the columns, and a copyright line.
+  // its logo and tagline, the columns, and a copyright line. It leaves out
+  // ApostropheCMS links, since the site notice can say it's a demo.
   const copyright = global.footerCopyright ||
     `© ${new Date().getFullYear()} ${global.siteTitle || ''}`.trim();
   return (
@@ -393,9 +394,6 @@ function Footer({
       </div>
       <div className="footer__section footer__bottom">
         <span>{copyright}</span>
-        <a href="https://apostrophecms.com/?utm_source=demo">
-          {__t('project:footerBuiltWith')}
-        </a>
       </div>
     </footer>
   );

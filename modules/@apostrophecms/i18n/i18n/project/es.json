@@ -257,6 +257,5 @@
   "footerColumnLinks": "Enlaces",
   "footerTagline": "Eslogan del pie de página",
   "footerCopyright": "Línea de copyright",
-  "footerCopyrightHelp": "Se muestra al final del pie de página. Déjelo vacío para mostrar © y el año con el título del sitio.",
-  "footerBuiltWith": "Sitio de demostración creado con ApostropheCMS"
+  "footerCopyrightHelp": "Se muestra al final del pie de página. Déjelo vacío para mostrar © y el año con el título del sitio."
 }

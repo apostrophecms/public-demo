@@ -257,6 +257,5 @@
   "footerColumnLinks": "Links",
   "footerTagline": "Fußzeilen-Slogan",
   "footerCopyright": "Copyright-Zeile",
-  "footerCopyrightHelp": "Wird unten in der Fußzeile angezeigt. Leer lassen, um © und das Jahr mit dem Seitentitel anzuzeigen.",
-  "footerBuiltWith": "Demo-Website, erstellt mit ApostropheCMS"
+  "footerCopyrightHelp": "Wird unten in der Fußzeile angezeigt. Leer lassen, um © und das Jahr mit dem Seitentitel anzuzeigen."
 }
