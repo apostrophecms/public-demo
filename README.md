@@ -77,6 +77,23 @@ node app @apostrophecms/user:add admin admin
 npm run dev
 ```
 
+#### The `pro` branch
+
+The `pro` branch adds the Advanced Permission, Doc Template Library and Section Template Library
+Pro extensions, which need an ApostropheCMS Pro license to install, plus the content assistant and
+the MCP server. In `.env`, set `APOS_BASE_URL` (`http://localhost:3000` in development), which the
+MCP server requires, and `APOS_ANTHROPIC_KEY` to turn the assistant on.
+
+Advanced Permission replaces roles with groups, so a fresh database gets its first admin this way
+instead:
+
+```sh
+node app @apostrophecms-pro/advanced-permission-group:add-admin admin
+node app @apostrophecms/user:add admin --group=admin
+```
+
+An existing database needs nothing: on first start, its users' roles become groups.
+
 ---
 
 ## Architecture Overview

@@ -82,6 +82,37 @@ apostrophe({
     author: {},
 
     // Import and export content
-    '@apostrophecms/import-export': {}
+    '@apostrophecms/import-export': {},
+
+    // ApostropheCMS Pro extensions
+
+    // Permission groups and per-document permissions
+    '@apostrophecms-pro/advanced-permission-group': {},
+    '@apostrophecms-pro/advanced-permission': {},
+
+    // Reusable page and piece templates
+    '@apostrophecms-pro/doc-template-library': {},
+
+    // Reusable sections of widgets. The widgets they may hold are configured
+    // in modules/@apostrophecms-pro/section-template-library/index.js
+    '@apostrophecms-pro/section-template-library': {},
+    '@apostrophecms-pro/section-template-tag': {},
+
+    // AI
+
+    // The content assistant in the admin UI. It runs on the AI provider
+    // configured in modules/@apostrophecms/ai/index.js, and is inactive
+    // without one. `enabled` goes outside of `options`.
+    '@apostrophecms/assistant': {
+      enabled: true
+    },
+
+    // The site's MCP server, for outside AI tools such as Claude. It brings
+    // its own model, so it needs no AI provider, but its OAuth server
+    // requires the site's baseUrl: set APOS_BASE_URL, e.g.
+    // http://localhost:3000 in development.
+    '@apostrophecms/mcp': {
+      enabled: true
+    }
   }
 });
