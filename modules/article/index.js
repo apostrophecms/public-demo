@@ -108,6 +108,8 @@ export default {
     return {
       // The editor fetches a new article's defaults with `_newInstance`.
       // Credit the current user's author by default, creating it if needed.
+      // The insert that follows carries the editor's choice, even an empty
+      // byline, so `creditCreator` leaves it alone.
       async post(_super, req) {
         if (req.body._newInstance && !req.body._authors) {
           const author = await self.apos.author.ensureForUser(req.user);
@@ -115,12 +117,38 @@ export default {
             req.body._authors = [ author ];
           }
         }
+        if (!req.body._newInstance) {
+          req.demoBylineChosen = true;
+        }
         return _super(req);
       }
     };
   },
   handlers(self) {
     return {
+      beforeInsert: {
+        // Articles created without the editor's form (scripts, the AI
+        // assistant) credit the current user's author, as the form does by
+        // default. Only the article's first copy in a locale: publishing a
+        // draft for the first time copies the draft's byline as it is.
+        async creditCreator(req, doc) {
+          if (req.demoBylineChosen || doc._authors?.length) {
+            return;
+          }
+          if (doc.aposDocId && doc.aposLocale && await self.apos.doc.db.findOne({
+            aposDocId: doc.aposDocId,
+            aposLocale: doc.aposLocale.endsWith(':draft')
+              ? doc.aposLocale.replace(/:draft$/, ':published')
+              : doc.aposLocale.replace(/:published$/, ':draft')
+          }, { projection: { _id: 1 } })) {
+            return;
+          }
+          const author = await self.apos.author.ensureForUser(req.user);
+          if (author) {
+            doc._authors = [ author ];
+          }
+        }
+      },
       beforeSave: {
         // Anyone who edits an article gets an author, even if they are not
         // credited on this one, so they are ready to be picked as a byline.

@@ -6,7 +6,11 @@ export default {
     label: 'project:hero',
     icon: 'link-icon',
     previewImage: 'svg',
-    description: 'project:heroDescription'
+    description: 'project:heroDescription',
+    // When the AI assistant picks this widget
+    aiWhen: 'The intro at the top of a page: a heading, a sentence or two and ' +
+      'buttons. At most one per page, first in its area. Its buttons go in its ' +
+      'links, not in a separate Button widget.'
   },
   fields: {
     add: {
