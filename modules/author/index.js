@@ -16,6 +16,8 @@ export default {
     alias: 'author',
     label: 'project:author',
     pluralLabel: 'project:authors',
+    // The default, `G,A`, is already taken by articles.
+    shortcut: 'G,Shift+A',
     // A byline is a name, which does not change between locales, so there is
     // one author per person rather than one per locale.
     localized: false,
