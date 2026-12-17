@@ -55,7 +55,7 @@
   },
   "devDependencies": {
     "eslint": "^9.39.5",
-    "eslint-config-apostrophe": "^6.1.0",
+    "eslint-config-apostrophe": "^7.0.0",
     "nodemon": "^3.1.14"
   },
   "allowScripts": {
