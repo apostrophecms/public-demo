@@ -22,11 +22,11 @@ export default () => {
     });
   });
 
-  // Refreshing the page content re-renders the header with the light logo,
-  // so swap the dark one back in whenever that happens.
+  // Refreshing the page content re-renders the header and footer with the
+  // light logo, so swap the dark one back in whenever that happens.
   const refreshable = document.querySelector('[data-apos-refreshable]');
   if (refreshable) {
-    new MutationObserver(() => updateNavLogo(isDark()))
+    new MutationObserver(() => updateLogos(isDark()))
       .observe(refreshable, {
         childList: true,
         subtree: true
@@ -39,7 +39,7 @@ export default () => {
 
   function setDark(dark) {
     document.body.classList.toggle('dark', dark);
-    updateNavLogo(dark);
+    updateLogos(dark);
   }
 
   // localStorage can throw when storage is blocked (some private windows).
@@ -59,17 +59,16 @@ export default () => {
     }
   }
 
-  // The logo URLs come from data attributes rendered in views/layout.jsx.
+  // The logo URLs come from data attributes that SiteLogo in views/layout.jsx
+  // renders on the header and footer logos.
   // Only http(s) URLs are accepted before they are assigned to `src`.
-  function updateNavLogo(dark) {
-    const logo = document.getElementById('nav-logo');
-    if (!logo) {
-      return;
-    }
-    const url = safeUrl(logo.getAttribute(dark ? 'data-dark-url' : 'data-light-url'));
-    if (url && logo.getAttribute('src') !== url) {
-      logo.setAttribute('src', url);
-    }
+  function updateLogos(dark) {
+    document.querySelectorAll('[data-site-logo]').forEach((logo) => {
+      const url = safeUrl(logo.getAttribute(dark ? 'data-dark-url' : 'data-light-url'));
+      if (url && logo.getAttribute('src') !== url) {
+        logo.setAttribute('src', url);
+      }
+    });
   }
 
   function safeUrl(value) {

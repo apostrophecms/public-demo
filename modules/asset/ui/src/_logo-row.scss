@@ -1,0 +1,56 @@
+.logo-row-widget {
+  display: grid;
+  gap: 22px;
+  padding: 40px 0;
+}
+
+p.logo-row__heading {
+  margin: 0;
+  text-align: center;
+  font-size: var(--text-size-default);
+  color: var(--default-color);
+}
+
+.logo-row__items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 18px 48px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  @media screen and (max-width: 600px) {
+    gap: 16px 32px;
+  }
+}
+
+.logo-row__link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+// Logos come in every shape. A fixed height with an automatic width keeps a
+// row of wide wordmarks and square marks on one visual line.
+.logo-row__image {
+  display: block;
+  height: 40px;
+  width: auto;
+  max-width: 180px;
+  object-fit: contain;
+
+  // Smaller on phones, so six logos fit in three rows instead of five.
+  @media screen and (max-width: 600px) {
+    height: 28px;
+  }
+}
+
+// Shown in place of a missing image, so it is sized to sit in the row like one.
+.logo-row__name {
+  font-family: var(--heading-font);
+  font-size: var(--text-size-heading-5);
+  font-weight: 700;
+  color: var(--default-color);
+}

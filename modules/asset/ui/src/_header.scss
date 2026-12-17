@@ -7,6 +7,21 @@
   padding: 20px 0 40px 0;
 }
 
+// The `headerFullWidth` global setting: the nav bar spans the window with
+// square corners and sits right under the site notice. The bar's own styles
+// are in _nav.scss.
+.header--full {
+  height: auto;
+  padding-top: 0;
+
+  .nav-bar {
+    width: 100%;
+    max-width: none;
+    border-radius: 0;
+    padding: 12px clamp(20px, 4vw, 48px);
+  }
+}
+
 .breadcrumb {
   display: flex;
   justify-content: center;
@@ -53,4 +68,25 @@
 .current-page {
   color: inherit;
   text-decoration: none;
+}
+
+// Optional one-line bar above the header, from the `siteNotice` global
+// setting (modules/@apostrophecms/global/index.js).
+.site-notice {
+  background: var(--heading-color);
+  color: var(--background-color);
+  font-size: 0.875rem;
+  text-align: center;
+
+  p {
+    margin: 0;
+    padding: 0.5rem 1rem;
+  }
+}
+
+.site-notice__link {
+  color: inherit;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }

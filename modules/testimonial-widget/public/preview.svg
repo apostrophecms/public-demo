@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="130px" height="89px" viewBox="0 0 130 89" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title>Testimonial</title>
+    <rect width="130" height="89" fill="#FFFFFF"/>
+    <rect x="11.2" y="11.2" width="107.6" height="66.6" rx="4.8" fill="#F2F6FD" stroke="#ADC4FE" stroke-width="2.4"/>
+    <text x="65" y="34" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#2C5AD8">&#8220;</text>
+    <line x1="30" y1="42" x2="100" y2="42" stroke="#2C5AD8" stroke-width="4" stroke-linecap="round"/>
+    <line x1="38" y1="51" x2="92" y2="51" stroke="#2C5AD8" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="50" cy="64" r="5" fill="#ADC4FE"/>
+    <line x1="60" y1="64" x2="82" y2="64" stroke="#ADC4FE" stroke-width="3" stroke-linecap="round"/>
+</svg>
