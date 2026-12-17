@@ -171,7 +171,10 @@
   a {
     text-decoration: none;
     font-size: 3rem;
-    color: var(--surface-color);
+    // White in both modes, like the language links and Close button: the
+    // menu background stays dark, while --surface-color turns dark in dark
+    // mode and made these links unreadable.
+    color: var(--contrast-color);
     transition: opacity 0.8s ease;
 
     &:hover {
