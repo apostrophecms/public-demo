@@ -249,6 +249,8 @@
   "siteNotice": "Site Notice",
   "siteNoticeHelp": "A one-line bar shown above the header on every page. Leave the text empty to hide it.",
   "siteNoticeText": "Notice Text",
+  "headerFullWidth": "Full-Width Header",
+  "headerFullWidthHelp": "Stretch the navigation bar across the whole window instead of the rounded bar in the middle.",
   "localeFlags": "Show Flags in the Language Menu",
   "localeFlagsHelp": "Flags stand for countries, not languages. Turn this off to show a globe icon instead.",
   "footerColumns": "Footer Columns",

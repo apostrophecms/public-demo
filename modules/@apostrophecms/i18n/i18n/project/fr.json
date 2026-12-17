@@ -249,6 +249,8 @@
   "siteNotice": "Bandeau d’annonce",
   "siteNoticeHelp": "Une barre d’une ligne affichée au-dessus de l’en-tête sur chaque page. Laissez le texte vide pour la masquer.",
   "siteNoticeText": "Texte de l’annonce",
+  "headerFullWidth": "En-tête pleine largeur",
+  "headerFullWidthHelp": "Étendre la barre de navigation sur toute la fenêtre au lieu de la barre arrondie au centre.",
   "localeFlags": "Afficher les drapeaux dans le menu des langues",
   "localeFlagsHelp": "Les drapeaux représentent des pays, pas des langues. Désactivez cette option pour afficher une icône de globe.",
   "footerColumns": "Colonnes du pied de page",

@@ -249,6 +249,8 @@
   "siteNotice": "Hinweisleiste",
   "siteNoticeHelp": "Eine einzeilige Leiste über der Kopfzeile auf jeder Seite. Lassen Sie den Text leer, um sie auszublenden.",
   "siteNoticeText": "Hinweistext",
+  "headerFullWidth": "Kopfzeile in voller Breite",
+  "headerFullWidthHelp": "Die Navigationsleiste über das ganze Fenster ziehen statt der abgerundeten Leiste in der Mitte.",
   "localeFlags": "Flaggen im Sprachmenü anzeigen",
   "localeFlagsHelp": "Flaggen stehen für Länder, nicht für Sprachen. Schalten Sie dies aus, um stattdessen ein Globus-Symbol anzuzeigen.",
   "footerColumns": "Fußzeilen-Spalten",

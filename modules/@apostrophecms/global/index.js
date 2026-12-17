@@ -49,6 +49,15 @@ export default {
           }
         }
       },
+      // Full width: the nav bar spans the window with square corners instead
+      // of the rounded bar centered at its own width. Off by default, so
+      // existing sites keep the look they had.
+      headerFullWidth: {
+        label: 'project:headerFullWidth',
+        help: 'project:headerFullWidthHelp',
+        type: 'boolean',
+        def: false
+      },
       // Flags stand for countries, not languages. Sites whose languages don't
       // map to one country each can show a globe icon instead.
       localeFlags: {
@@ -108,7 +117,7 @@ export default {
       },
       header: {
         label: 'project:header',
-        fields: [ 'headerButton', 'siteNotice', 'localeFlags' ]
+        fields: [ 'headerButton', 'siteNotice', 'headerFullWidth', 'localeFlags' ]
       },
       footer: {
         label: 'project:footer',

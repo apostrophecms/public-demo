@@ -7,6 +7,21 @@
   padding: 20px 0 40px 0;
 }
 
+// The `headerFullWidth` global setting: the nav bar spans the window with
+// square corners and sits right under the site notice. The bar's own styles
+// are in _nav.scss.
+.header--full {
+  height: auto;
+  padding-top: 0;
+
+  .nav-bar {
+    width: 100%;
+    max-width: none;
+    border-radius: 0;
+    padding: 12px clamp(20px, 4vw, 48px);
+  }
+}
+
 .breadcrumb {
   display: flex;
   justify-content: center;

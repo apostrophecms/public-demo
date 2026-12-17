@@ -223,7 +223,7 @@ function Header({
   home, page, global, localizations, apos, Template, __t
 }) {
   return (
-    <header className="header">
+    <header className={(global && global.headerFullWidth) ? 'header header--full' : 'header'}>
       <div className="nav-bar">
         <h2>
           {/* Locale-aware: a hardcoded "/" sends visitors from /fr or /de to

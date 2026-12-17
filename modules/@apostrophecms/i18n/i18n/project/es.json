@@ -249,6 +249,8 @@
   "siteNotice": "Aviso del sitio",
   "siteNoticeHelp": "Una barra de una línea que se muestra sobre el encabezado en cada página. Deje el texto vacío para ocultarla.",
   "siteNoticeText": "Texto del aviso",
+  "headerFullWidth": "Encabezado a todo el ancho",
+  "headerFullWidthHelp": "Extender la barra de navegación por toda la ventana en lugar de la barra redondeada en el centro.",
   "localeFlags": "Mostrar banderas en el menú de idiomas",
   "localeFlagsHelp": "Las banderas representan países, no idiomas. Desactive esta opción para mostrar un icono de globo.",
   "footerColumns": "Columnas del pie de página",
